@@ -151,6 +151,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [Embedded Finance Explained](https://www.mckinsey.com/) – Overview of embedded financial services.
 - [FinTech Regulatory Landscape](https://www.bis.org/) – Global regulatory perspectives on FinTech.
 - [Open Banking Guide](https://www.openbanking.org.uk/) – Best practices for open banking adoption.
+- [SeriesExam](https://seriesexam.com/) – Free FINRA SIE exam simulator, 2026 T+1 financial calculators, and regulatory study guides.
 
 ### Courses
 - *Introduction to FinTech* – Overview of modern financial technologies.
